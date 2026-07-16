@@ -159,7 +159,7 @@ export default function Glossary() {
           </div>
         </div>
         <Link href="/course" className="hero-cta">
-          לפרטי הקורס →
+          Explore the course →
         </Link>
         <div className="scroll-hint">
           <span>scroll to explore</span>

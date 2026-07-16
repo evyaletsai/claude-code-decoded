@@ -1,136 +1,165 @@
 export const COURSE_URL = "https://letsai.co.il/product/claude-code-course/";
 
+export const COURSE_STATS = [
+  { n: "6", l: "Live Zoom sessions" },
+  { n: "12h", l: "Of instruction" },
+  { n: "09", l: "Modules" },
+  { n: "0", l: "Coding required" },
+];
+
 export const SYLLABUS = [
   {
     n: "01",
-    title: "מבואות",
+    title: "Foundations",
     items: [
-      "מבוא לקלוד קוד והיכרות עם סביבת אנטרופיק",
-      "הכלים של קלוד והמוצרים השונים בסביבת אנטרופיק",
-      "השפה של אנטרופיק — מונחים שחייבים להכיר",
+      "Intro to Claude Code and the Anthropic ecosystem",
+      "Claude's tools and the products around them",
+      "The Anthropic vocabulary — terms you have to know",
     ],
   },
   {
     n: "02",
-    title: "מאגר כלים",
+    title: "The Toolbox",
     items: [
-      "צוות ה-AI שלכם — הכלים שעובדים בשבילכם",
-      "מאגרי סקילים",
-      "מאגרי MCP",
-      "מאגרי פלאגינים",
+      "Your AI team — the tools that work for you",
+      "Skill registries",
+      "MCP registries",
+      "Plugin registries",
     ],
   },
   {
     n: "03",
-    title: "קלוד צ'אט",
+    title: "Claude Chat",
     items: [
-      "היכרות עם הצ'אט של קלוד",
-      "פתיחת חשבון, בחירת חבילה והבנת הממשק",
-      "עבודה עם פרויקטים וניתוח בקונטקסט גדול",
-      "חיבור קלוד לכלים חיצוניים ומקורות מידע (קונקטורים ו-MCP)",
-      "התאמת קלוד לסגנון הכתיבה האישי שלכם",
+      "Getting to know the Claude chat interface",
+      "Opening an account, picking a plan, reading the UI",
+      "Working with Projects and large-context analysis",
+      "Connecting Claude to external tools and data (connectors and MCP)",
+      "Tuning Claude to your personal writing style",
     ],
   },
   {
     n: "04",
-    title: "הגברת פרודוקטיביות עם קלוד",
+    title: "Productivity with Claude",
     items: [
-      "יצירת מסמכים, טבלאות, קוד ותוצרים אינטראקטיביים",
-      "ניתוח נתונים וקבצים בצורה חכמה",
-      "עבודה עם קבצי אקסל ודוחות",
-      "שימוש בקלוד בתוך מצגות",
-      "מחקרי עומק והפקת תובנות עסקיות מדאטה גולמי",
+      "Creating documents, tables, code, and interactive artifacts",
+      "Analyzing data and files intelligently",
+      "Working with spreadsheets and reports",
+      "Using Claude inside presentations",
+      "Deep research and turning raw data into business insight",
     ],
   },
   {
     n: "05",
-    title: "תחילת עבודה עם Claude Code",
+    title: "Getting Started with Claude Code",
     items: [
-      "מה זה Claude Code ולמה הוא שימושי גם למי שלא יודע לתכנת",
-      "התקנה, התחברות והיכרות עם סביבת העבודה",
-      "עבודה עם Claude דרך הדפדפן והמחשב",
-      "עבודה מסודרת עם פרויקטים, קבצים ומשימות",
-      "צעדים ראשונים בבנייה, עריכה ושיפור של קוד",
+      "What Claude Code is, and why it matters even if you don't code",
+      "Installation, sign-in, and finding your way around",
+      "Working with Claude from the browser and the desktop",
+      "Running projects, files, and tasks in an orderly way",
+      "First steps in building, editing, and improving code",
     ],
   },
   {
     n: "06",
-    title: "עיצוב ובניית ממשקים עם Claude",
+    title: "Designing and Building Interfaces",
     items: [
-      "שימוש ב-Claude לתכנון, עיצוב ואפיון ממשקים",
-      "מרעיון למסך, רכיב, דף או מוצר ראשוני עם Claude Design",
-      "עבודה בשיטת Vibe Design ליצירת תוצרים ויזואליים במהירות",
+      "Using Claude to plan, design, and spec interfaces",
+      "From idea to screen, component, page, or first product with Claude Design",
+      "Working the Vibe Design way to ship visuals fast",
     ],
   },
   {
     n: "07",
-    title: "סקילים ופלאגינים",
+    title: "Skills and Plugins",
     items: [
-      "מה הם סקילים ופלאגינים ולמה הם משנים את צורת העבודה עם AI",
-      "איך משתמשים בסקילים מוכנים",
-      "איך מתכננים ובונים סקיל מותאם אישית",
-      "הדגמה מעשית: יצירה ושימוש בסקיל בתוך Claude",
-      "היכרות עם פלאגינים בסביבת Cowork",
+      "What skills and plugins are, and why they change how you work with AI",
+      "How to use off-the-shelf skills",
+      "How to plan and build a custom skill",
+      "Hands-on: creating and using a skill inside Claude",
+      "Getting to know plugins in the Cowork environment",
     ],
   },
   {
     n: "08",
-    title: "אוטומציות והפעלה מרחוק",
+    title: "Automation and Remote Execution",
     items: [
-      "איך לגרום ל-Claude לבצע משימות חוזרות",
-      "יצירת משימות מתוזמנות ואוטומציות פשוטות",
-      "תהליכים קבועים, תזמונים והפעלה מרחוק",
-      "ניהול משימות בעזרת Dispatch",
+      "Getting Claude to handle repetitive work",
+      "Creating scheduled tasks and simple automations",
+      "Standing processes, schedules, and remote triggers",
+      "Managing tasks with Dispatch",
     ],
   },
   {
     n: "09",
-    title: "יוזקייסים מעשיים מהשטח",
+    title: "Real-World Use Cases",
     items: [
-      "בניית דשבורד נתונים עם קלוד קוד",
-      "יצירת הצעות מחיר על בסיס סיכומי פגישות ומיילים",
-      "בניית לומדות ותוצרי הדרכה בעזרת קלוד קוד",
+      "Building a data dashboard with Claude Code",
+      "Generating quotes from meeting notes and emails",
+      "Building courseware and training material with Claude Code",
     ],
   },
 ];
 
 export const LECTURERS = [
   {
-    name: "אביתר אדרי",
-    role: "שותף מייסד Let's AI",
-    bio: "יועץ בכיר למנהלים, חברות וארגונים, ומנחה תוכנית הטלוויזיה \"בינה אחרת\" (ערוץ 10). מומחה פרסום ודיגיטל מבוסס בינה מלאכותית, מרצה ומנחה סדנאות וקורסים בארץ ובעולם בנושא GenAI ו-Vibe Coding.",
+    name: "Evyatar Edri",
+    initials: "EE",
+    role: "Co-founder, Let's AI",
+    bio: "Senior advisor to executives, companies, and organizations, and host of the TV show \"Bina Acheret\" (Channel 10). An expert in AI-driven advertising and digital, teaching workshops and courses on GenAI and vibe coding in Israel and abroad.",
   },
   {
-    name: "איריס פלד",
-    role: "טכנו פדגוגית Let's AI",
-    bio: "מדריכה ארצית (לשעבר) באגף מדעים במשרד החינוך, משלבת מדע, אמנות וחינוך. מובילת קורס הוייב קודינג של Let's AI ואשפית Claude Code.",
+    name: "Iris Peled",
+    initials: "IP",
+    role: "Techno-pedagogue, Let's AI",
+    bio: "Former national instructor at the Israeli Ministry of Education's science division, blending science, art, and education. Leads the Let's AI vibe coding course and is a Claude Code wizard.",
   },
   {
-    name: "חגי ראיין פן שרון",
-    role: "מומחה אוטומציות",
-    bio: "מומחה באוטומציות, בניית סוכנים ושילוב בין GenAI לעולם העוזרים החכמים. אחראי ב-Let's AI על הכשרות האוטומציות והסוכנים.",
+    name: "Hagai Ryan Pen Sharon",
+    initials: "HP",
+    role: "Automation Expert",
+    bio: "An expert in automation, agent building, and the intersection of GenAI and smart assistants. Leads automation and agent training at Let's AI.",
   },
 ];
 
 export const TESTIMONIALS = [
   {
     name: "Barak S.",
-    text: "בתור אחד שעשה כמה קורסים בתחום ה-AI אני אומר רשמית שזה הקורס הכי טוב בפער שעברתי. הזומים מתנהלים בצורה פנומנלית והמרצים מקצוענים בצורה יוצאת דופן.",
+    text: "As someone who has taken a number of AI courses, I'll say it officially: this is by far the best one I've been through. The Zoom sessions are phenomenal and the instructors are exceptionally professional.",
   },
   {
     name: "Ilona T.",
-    text: "הקורס ממש מעולה — ברור, מעניין ונותן המון ערך. אביתר מרצה אלוף, זמין בטירוף ותמיד שם לעזור.",
+    text: "The course is genuinely excellent — clear, engaging, and packed with value. Evyatar is a champion of a lecturer, insanely available and always there to help.",
   },
   {
     name: "Or A.",
-    text: "קורס מושקע ופשוט וקל להבנה. נותן ממש בסיס שממנו אפשר להתפתח קדימה בצורה קלה יותר.",
+    text: "A polished course that's simple and easy to follow. It gives you a real base to grow from.",
   },
 ];
 
 export const FORMAT_ITEMS = [
-  "6 מפגשי לייב זום (סה\"כ כ-12 שעות)",
-  "שיעורים מוקלטים לצפייה חוזרת",
-  "מדריכים כתובים וקבצים להורדה",
-  "משימות תרגול ומבחנים",
-  "גישה מהמחשב או מהנייד",
+  {
+    title: "6 live Zoom sessions",
+    body: "Roughly 12 hours of instruction, taught live with room for questions.",
+  },
+  {
+    title: "Recorded lessons",
+    body: "Every session is recorded so you can rewatch on your own schedule.",
+  },
+  {
+    title: "Written guides and files",
+    body: "Downloadable guides and working files that follow each module.",
+  },
+  {
+    title: "Exercises and quizzes",
+    body: "Practice assignments and tests so the material actually sticks.",
+  },
+  {
+    title: "Desktop or mobile",
+    body: "Access the whole course from a computer or your phone.",
+  },
+  {
+    title: "No background needed",
+    body: "Built for people with no technical background and no experience with code.",
+  },
 ];

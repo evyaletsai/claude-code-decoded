@@ -13,10 +13,10 @@ export default function SiteNav() {
       </Link>
       <div className="site-nav-links">
         <Link href="/" className={pathname === "/" ? "active" : ""}>
-          גלוסרי
+          Glossary
         </Link>
         <Link href="/course" className={pathname === "/course" ? "active" : ""}>
-          קורס
+          Course
         </Link>
       </div>
     </nav>
